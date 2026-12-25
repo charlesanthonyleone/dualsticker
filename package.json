@@ -1,0 +1,21 @@
+{
+  "name": "dualsticker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DualSticker — Blend two reaction GIFs or clips into one seamless looping Dual Sticker GIF right in your browser.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "node scripts/browser-test.mjs"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "gifuct-js": "^2.1.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1",
+    "vite": "^6.0.7"
+  }
+}
